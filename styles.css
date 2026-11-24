@@ -1,0 +1,46 @@
+/* 针对视频滚动字幕广告的样式 */
+
+/* 隐藏 marquee 标签 */
+marquee[data-ad-removed="true"],
+*[data-ad-removed="true"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  width: 0 !important;
+  overflow: hidden !important;
+  position: absolute !important;
+  z-index: -9999 !important;
+}
+
+/* 常见视频网站滚动广告选择器 */
+[class*="marquee"] {
+  animation-play-state: paused !important;
+}
+
+/* 视频播放器内滚动横幅 */
+.video-player [class*="scroll"],
+.player-container [class*="scroll"],
+[class*="player"] [class*="ticker"],
+[class*="player"] [class*="marquee"] {
+  display: none !important;
+}
+
+/* B站 */
+.bilibili-player [class*="ad"],
+.bilibili-player [class*="promo"] {
+  display: none !important;
+}
+
+/* YouTube */
+.ytp-scroll-miniplayer,
+.ytp-paid-content-overlay {
+  display: none !important;
+}
+
+/* 优酷 */
+.prism-player [class*="ad"],
+.prism-player [class*="promotion"] {
+  display: none !important;
+}
